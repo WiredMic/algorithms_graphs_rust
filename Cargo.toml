@@ -1,0 +1,17 @@
+[package]
+name = "graph"
+version = "0.1.0"
+edition = "2024"
+readme = "README.org"
+license-file = "LICENSE"
+license = "GPL-3.0-or-later"
+keywords = ["graphs","algorithms"]
+
+[dependencies]
+
+[dependencies.uuid]
+version = "1.18.1"
+# Lets you generate random UUIDs
+features = [
+    "v4",
+]
